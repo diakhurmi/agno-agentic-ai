@@ -1,0 +1,14 @@
+# Environment variables and secrets
+.env
+
+# Python environment
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Generated files
+*.pdf
